@@ -1,0 +1,6 @@
+out/
+third_party/
+__pycache__/
+*.state
+*_regress.json
+docs/*.png
